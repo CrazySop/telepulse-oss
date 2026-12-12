@@ -1,8 +1,14 @@
 # TelePulse OSS
 
-[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**
+[English](README.md) | [简体中文](README.zh-CN.md) | **日本語**　·　**[プロジェクト紹介 ↗](https://crazysop.github.io/projects/telepulse-oss/?lang=ja)**
 
-> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+`ソースのみ` · Rust · Tauri 2 · React
+
+**ローカル動画を整理し、端末内の HTTP ブリッジで Telegram 動画を再生します。**
+
+一括取り込み後、長さやサイズ順に整理できます。オンライン取得は 1 日 2 本まで、最大 1080p です。
+
+[操作画面](docs/screenshots/01-workbench.png)
 
 ## 画面プレビュー
 
@@ -117,3 +123,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\verify-oss.ps1 -Carg
 ## ライセンス
 
 [MIT License](LICENSE) で公開しています。
+
+---
+
+> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
